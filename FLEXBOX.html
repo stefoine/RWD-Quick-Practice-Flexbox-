@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ANNE STEPHANNE (FLEXBOX)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Neonderthaw&display=swap" rel="stylesheet">
+    <style>
+        body{
+    	    background-color: rgb(242, 238, 142);
+    	    align-items: center;
+    	    margin: auto;
+    	    box-sizing: border-box;
+        }
+
+        .h1{
+            display: flex;
+            justify-content: center;
+            align-items: center; 
+            font-family: 'Indie Flower', cursive;
+  		    font-weight: 400;
+  		    font-size: 60px;
+  		    text-shadow: 2px 2px rgb(59, 49, 49);
+  		    text-align: center;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        nav a {
+            display: inline-flex;
+            color: rgb(0, 0, 0);
+            font-family: 'Indie Flower', cursive;
+            font-size: 30px;
+            padding: 20px 30px;
+        }
+
+        nav a:hover {
+            background-color: black;
+            color: rgb(242, 238, 142);
+        }
+
+        .main {
+            display: grid;
+            grid-template-columns: 3fr 1fr;
+            gap: 20px;
+            width: 80%;
+            max-width: 1200px;
+        }
+
+        .lyrics {
+            padding-left: 90px; 
+            border-radius: 5px;
+            font-size: 20px;
+        }
+
+        .sidebar {
+            padding: 20px;
+            border-radius: 5px;
+        }
+
+        .sidebar h3 {
+            margin-top: 100px;
+        }
+
+        .sidebar ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .sidebar ul li {
+            margin: 10px 0;
+        }
+
+        footer {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="h1">-ˋˏ✄┈┈┈┈ Anne Stephanne ┈┈┈┈┈┈</h1>
+    <nav class="nav">
+        <a href="https://www.instagram.com/ms_buenaflor/">Instagram </a> ── .✦
+        <a href="https://www.facebook.com/ms.bnflr">Facebook </a> .✦ ──
+        <a href="https://www.tiktok.com/@anne_stephanne">Tiktok</a>
+    </nav>
+    <div class="main">
+        <article>
+        </br>
+            <h2>₊˚⛅.ೃ࿔*:🌻･ I like yellow—it's sunshine in color. ₊˚⛅.ೃ࿔*:🌻･</h2>
+         </br>
+            <p class="lyrics">Look at the stars</p>
+            <p class="lyrics">Look how they shine for you</p>
+            <p class="lyrics">And everything you do</p>
+            <p class="lyrics">Yeah, they were all yellow</p>
+            <p class="lyrics">I came along</p>
+            <p class="lyrics">I wrote a song for you</p>
+            <p class="lyrics">And all the things you do</p>
+            <p class="lyrics">And it was called "Yellow"</p>
+        </article>
+    <div class="sidebar">
+        <h3>Sidebar</h3>
+            <p>Here is the link: Yellow</p>
+            <ul>
+                <li>Lyrics</li>
+                <li>Youtube</li>
+                <li>Karaoke</li>
+            </ul>
+    </div>
+    </div>
+    <footer>
+        <p>&copy 2025 annestephanne | All rights reserved.</p>
+    </footer>
+</body>
+</html>
